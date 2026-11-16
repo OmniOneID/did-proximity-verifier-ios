@@ -78,7 +78,7 @@ xcodebuild -project source/ProximityVerifier.xcodeproj -scheme ProximityVerifier
 | 항목       | 값                                                       |
 |------------|----------------------------------------------------------|
 | 패키지     | `https://github.com/OmniOneID/did-proximity-sdk-ios.git` |
-| 의존 규칙  | 정확한 버전 `1.0.0` (태그 `v1.0.0`)                      |
+| 의존 규칙  | 정확한 버전 `3.0.0` (태그 `v3.0.0`)                      |
 | Product    | `MdocReader` (`import MdocReader`)                       |
 
 받아 온 리비전은 `source/ProximityVerifier.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved` 에 고정됩니다. 새 SDK 릴리스로 올리려면 Xcode 의 **Project → Package Dependencies** 에서 버전을 바꿉니다.

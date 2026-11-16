@@ -10,7 +10,7 @@ is linked into the app binary through it. The app also bundles one font file, li
 <br>
 
 **MdocProximitySDK**
-MdocProximitySDK(1.0.0) — Apache-2.0
+MdocProximitySDK(3.0.0) — Apache-2.0
 (https://github.com/OmniOneID/did-proximity-sdk-ios)
 
 <br>

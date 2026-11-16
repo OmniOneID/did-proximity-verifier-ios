@@ -70,8 +70,8 @@ After QA approval, manage the complete version control of all modules in a separ
 
    | Repository         | Version         | Changelog                   | Release                    |
    | ------------------ | --------------- | --------------------------- | --------------------------- |
-   | did-proximity-verifier-ios | V1.0.0 | [Changelog](https://github.com/OmniOneID/did-proximity-verifier-ios/blob/main/CHANGELOG.md) |
-   | did-proximity-sdk-ios      | V1.0.0 | [Changelog](https://github.com/OmniOneID/did-proximity-sdk-ios/blob/main/CHANGELOG.md) |
+   | did-proximity-verifier-ios | V3.0.0 | [Changelog](https://github.com/OmniOneID/did-proximity-verifier-ios/blob/main/CHANGELOG.md) |
+   | did-proximity-sdk-ios      | V3.0.0 | [Changelog](https://github.com/OmniOneID/did-proximity-sdk-ios/blob/main/CHANGELOG.md) |
    | ..                 | ..              | ..                           |
 
 <br>

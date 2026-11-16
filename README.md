@@ -78,7 +78,7 @@ The app uses the SDK as a Swift Package. The `MdocReader` product is already reg
 | Item       | Value                                                  |
 |------------|--------------------------------------------------------|
 | Package    | `https://github.com/OmniOneID/did-proximity-sdk-ios.git` |
-| Dependency | Exact version `1.0.0` (tag `v1.0.0`)                   |
+| Dependency | Exact version `3.0.0` (tag `v3.0.0`)                   |
 | Product    | `MdocReader` (`import MdocReader`)                      |
 
 The resolved revision is pinned in `source/ProximityVerifier.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved`. To move to a newer SDK release, change the version under **Project → Package Dependencies** in Xcode.
