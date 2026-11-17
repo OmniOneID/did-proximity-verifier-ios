@@ -15,9 +15,14 @@ jobs:
         with:
           script: |
             const author = context.payload.pull_request.user.login;
-            const reviewers = ['JoshuaLeeshock'].filter(reviewer => reviewer !== author);
-            if (reviewers.length === 0)
-                return;
+            let reviewers = ['JoshuaLeeshock','ejkim4619'];
+            if (reviewers.includes(author)) {
+              if(reviewers.length === 1)
+                  reviewers = reviewers.map(reviewer => reviewer === author ? 'mikyung-lee' : reviewer);
+              else {
+                  reviewers = reviewers.filter(reviewer => reviewer !== author);
+              }
+            }
             await github.rest.pulls.requestReviewers({
               owner: context.repo.owner,
               repo: context.repo.repo,
@@ -28,7 +33,7 @@ jobs:
         uses: actions/github-script@v6
         with:
           script: |
-            const assignees = ['JoshuaLeeshock']; // assignees
+            const assignees = ['mikyung-lee']; // assignees
             await github.rest.issues.addAssignees({
               owner: context.repo.owner,
               repo: context.repo.repo,
