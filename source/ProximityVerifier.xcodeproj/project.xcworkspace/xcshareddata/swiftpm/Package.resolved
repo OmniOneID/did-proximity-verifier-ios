@@ -1,0 +1,15 @@
+{
+  "originHash" : "f3ceada96e4aa40854b3e20b2891b3d4e5e22375d3058e0943219dac7b3e9d60",
+  "pins" : [
+    {
+      "identity" : "did-proximity-sdk-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/OmniOneID/did-proximity-sdk-ios.git",
+      "state" : {
+        "revision" : "0695c440d01fadc1618ffeb06fba5f1442d9398e",
+        "version" : "3.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
